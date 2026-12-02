@@ -1,6 +1,5 @@
-- Smaller runtime: Only support iOS 15 and newer. This reduce the size of the runtime, making the browser runs faster
-- Modular and interchangeable system: This makes the browser more versatile 
-- Modular design: Components are now modules, making the browser less complicated and more versatile
-- Advanced architecture: Integrating adblocker, JS scripts directly into the browser
-- AI subsystem + framework: This makes ForeverWeb AI features run more seamlessly and efficient
-- Completely rewritten: This makes ForeverWeb Lucid the fastest ForeverWeb we've ever built.
+- Fix: Updater for DEV channel
+- New: You can now add ForeverWeb to your home screen in Settings
+- New: Some visual tweaks
+- Remove: Addons
+- New: Build type in About ForeverWeb
